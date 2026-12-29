@@ -6,4 +6,5 @@ The default plugin index for [agentloft](https://github.com/BronOS/agentloft). D
 - `plugins`: the plugins Discover lists, one entry each.
 - `revoked`: plugin versions agentloft refuses to install or run.
 
-Listed: [Team](https://github.com/BronOS/agentloft-team).
+Listed: [Team](https://github.com/BronOS/agentloft-team), [Inbox](https://github.com/BronOS/agentloft-inbox),
+[Gmail](https://github.com/BronOS/agentloft-gmail).
