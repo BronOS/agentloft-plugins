@@ -1,5 +1,17 @@
 {
   "version": 1,
-  "plugins": [],
+  "plugins": [
+    {
+      "id": "bronos.team",
+      "name": "Team",
+      "description": "Lets one of your agents run a team of agents in a room: hire members, keep a timeline, export the whole run, and watch it on a live dashboard. Letting members go needs agentloft 0.5 or later.",
+      "repo": "https://github.com/BronOS/agentloft-team",
+      "tag": "v1.0.0",
+      "version": "1.0.0",
+      "sdk": "^1.0",
+      "author": "BronOS",
+      "icon": "group"
+    }
+  ],
   "revoked": []
 }
