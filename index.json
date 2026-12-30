@@ -50,8 +50,8 @@
       "name": "Jira",
       "description": "Gives Inbox the issues that have news for you and shows an issue when you open it. It changes nothing in Jira. For Jira Cloud, with an API token of yours. Needs agentloft 0.6 or later, and Inbox.",
       "repo": "https://github.com/BronOS/agentloft-jira",
-      "tag": "v1.1.0",
-      "version": "1.1.0",
+      "tag": "v1.1.1",
+      "version": "1.1.1",
       "sdk": "^1.0",
       "author": "BronOS",
       "icon": "check"
