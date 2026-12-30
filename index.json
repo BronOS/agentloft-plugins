@@ -17,8 +17,8 @@
       "name": "Inbox",
       "description": "One list of what waits for you, from every source that is on, such as Gmail: open an item, mark it read, snooze it, or send it to an agent with your notes. Secretary can sort it. Needs agentloft 0.6 or later.",
       "repo": "https://github.com/BronOS/agentloft-inbox",
-      "tag": "v1.1.0",
-      "version": "1.1.0",
+      "tag": "v1.2.0",
+      "version": "1.2.0",
       "sdk": "^1.0",
       "author": "BronOS",
       "icon": "list"
@@ -28,8 +28,8 @@
       "name": "Gmail",
       "description": "Gives your unread Gmail to Inbox and shows a mail when you open it. It can mark mail read or unread, and does nothing else to it. You sign in with a Google app of your own. Needs agentloft 0.6 or later, and Inbox.",
       "repo": "https://github.com/BronOS/agentloft-gmail",
-      "tag": "v1.0.0",
-      "version": "1.0.0",
+      "tag": "v1.1.0",
+      "version": "1.1.0",
       "sdk": "^1.0",
       "author": "BronOS",
       "icon": "mail"
@@ -39,8 +39,8 @@
       "name": "Google Chat",
       "description": "Gives your unread Google Chat messages to Inbox and shows the conversation when you open one. It can mark a conversation read or unread, and cannot write in it. For Google Workspace accounts; you sign in with a Google app of your own. Needs agentloft 0.6 or later, and Inbox.",
       "repo": "https://github.com/BronOS/agentloft-chat",
-      "tag": "v1.0.0",
-      "version": "1.0.0",
+      "tag": "v1.1.0",
+      "version": "1.1.0",
       "sdk": "^1.0",
       "author": "BronOS",
       "icon": "bubble"
@@ -50,8 +50,8 @@
       "name": "Jira",
       "description": "Gives Inbox the issues that have news for you and shows an issue when you open it. It changes nothing in Jira. For Jira Cloud, with an API token of yours. Needs agentloft 0.6 or later, and Inbox.",
       "repo": "https://github.com/BronOS/agentloft-jira",
-      "tag": "v1.0.0",
-      "version": "1.0.0",
+      "tag": "v1.1.0",
+      "version": "1.1.0",
       "sdk": "^1.0",
       "author": "BronOS",
       "icon": "check"
