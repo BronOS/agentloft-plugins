@@ -17,8 +17,8 @@
       "name": "Inbox",
       "description": "One list of what waits for you, from every source that is on, such as Gmail: open an item, mark it read, snooze it, or send it to an agent with your notes. Secretary can sort it. Needs agentloft 0.6 or later.",
       "repo": "https://github.com/BronOS/agentloft-inbox",
-      "tag": "v1.2.0",
-      "version": "1.2.0",
+      "tag": "v1.2.1",
+      "version": "1.2.1",
       "sdk": "^1.0",
       "author": "BronOS",
       "icon": "list"
