@@ -33,6 +33,17 @@
       "sdk": "^1.0",
       "author": "BronOS",
       "icon": "mail"
+    },
+    {
+      "id": "bronos.vault",
+      "name": "Vault",
+      "description": "Keeps your passwords, tokens and keys, sealed on this computer. Your agents run commands with them after you say yes, without being shown the secret. Needs agentloft 0.7 or later.",
+      "repo": "https://github.com/BronOS/agentloft-vault",
+      "tag": "v1.0.0",
+      "version": "1.0.0",
+      "sdk": "^1.0",
+      "author": "BronOS",
+      "icon": "eye"
     }
   ],
   "revoked": []
