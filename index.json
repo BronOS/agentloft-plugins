@@ -72,8 +72,8 @@
       "name": "Vault",
       "description": "Keeps your passwords, tokens and keys, sealed on this computer. Your agents run commands with them after you say yes, without being shown the secret. Needs agentloft 0.7 or later.",
       "repo": "https://github.com/BronOS/agentloft-vault",
-      "tag": "v1.1.0",
-      "version": "1.1.0",
+      "tag": "v1.2.0",
+      "version": "1.2.0",
       "sdk": "^1.0",
       "author": "BronOS",
       "icon": "eye"
@@ -81,10 +81,10 @@
     {
       "id": "bronos.ssh",
       "name": "SSH",
-      "description": "Your servers in a panel: connect with a click, also as root, through jump servers and with 2FA. Your agents run commands and copy files there after you say yes, without being shown a password. Needs agentloft 0.10 or later, and Vault 1.1.",
+      "description": "Your servers in a panel: connect with a click, also as root, through jump servers and with 2FA. Your agents run commands and copy files there after you say yes, without being shown a password. Imports many servers from a file. Needs agentloft 0.10 or later, and Vault 1.2.",
       "repo": "https://github.com/BronOS/agentloft-ssh",
-      "tag": "v1.0.0",
-      "version": "1.0.0",
+      "tag": "v1.1.0",
+      "version": "1.1.0",
       "sdk": "^1.0",
       "author": "BronOS",
       "icon": "term"
