@@ -7,5 +7,6 @@ The default plugin index for [agentloft](https://github.com/BronOS/agentloft). D
 - `revoked`: plugin versions agentloft refuses to install or run.
 
 Listed: [Team](https://github.com/BronOS/agentloft-team), [Inbox](https://github.com/BronOS/agentloft-inbox),
-[Gmail](https://github.com/BronOS/agentloft-gmail), [Vault](https://github.com/BronOS/agentloft-vault),
+[Gmail](https://github.com/BronOS/agentloft-gmail), [Google Chat](https://github.com/BronOS/agentloft-chat),
+[Jira](https://github.com/BronOS/agentloft-jira), [Vault](https://github.com/BronOS/agentloft-vault),
 [SSH](https://github.com/BronOS/agentloft-ssh).

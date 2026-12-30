@@ -35,6 +35,28 @@
       "icon": "mail"
     },
     {
+      "id": "bronos.chat",
+      "name": "Google Chat",
+      "description": "Gives your unread Google Chat messages to Inbox and shows the conversation when you open one. It can mark a conversation read or unread, and cannot write in it. For Google Workspace accounts; you sign in with a Google app of your own. Needs agentloft 0.6 or later, and Inbox.",
+      "repo": "https://github.com/BronOS/agentloft-chat",
+      "tag": "v1.0.0",
+      "version": "1.0.0",
+      "sdk": "^1.0",
+      "author": "BronOS",
+      "icon": "bubble"
+    },
+    {
+      "id": "bronos.jira",
+      "name": "Jira",
+      "description": "Gives Inbox the issues that have news for you and shows an issue when you open it. It changes nothing in Jira. For Jira Cloud, with an API token of yours. Needs agentloft 0.6 or later, and Inbox.",
+      "repo": "https://github.com/BronOS/agentloft-jira",
+      "tag": "v1.0.0",
+      "version": "1.0.0",
+      "sdk": "^1.0",
+      "author": "BronOS",
+      "icon": "check"
+    },
+    {
       "id": "bronos.secretary",
       "name": "Secretary",
       "description": "Sorts your Inbox by your own instructions, with a language model on your own server: a group, one line about each item, and why. It only says what it would mark as read. Needs agentloft 0.9 or later, and Inbox.",
