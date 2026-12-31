@@ -92,10 +92,10 @@
     {
       "id": "bronos.markdown",
       "name": "Markdown",
-      "description": "Opens a Markdown file as a document that you read and type in at once. Tables are edited cell by cell, links open with a click, pasted pictures are saved beside the file, and the file stays plain Markdown. Needs agentloft 0.12 or later.",
+      "description": "Opens a Markdown file as a document that you read and type in at once. Tables are edited cell by cell, the properties at the top are rows, links open with a click, pasted pictures are saved beside the file, and the file stays plain Markdown. Needs agentloft 0.12 or later.",
       "repo": "https://github.com/BronOS/agentloft-markdown",
-      "tag": "v1.0.0",
-      "version": "1.0.0",
+      "tag": "v1.1.0",
+      "version": "1.1.0",
       "sdk": "^1.0",
       "author": "BronOS",
       "icon": "pen"
